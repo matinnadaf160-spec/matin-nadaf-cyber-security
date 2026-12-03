@@ -1,107 +1,16 @@
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#07111f">
-<title>Matin Nadaf | Cyber Safety</title>
-<style>
-:root{--bg:#07111f;--panel:#101f33;--panel2:#0c192a;--text:#edf5ff;--muted:#9db0c8;--cyan:#38d9ff;--green:#45e0a8;--line:#203750}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#123052 0,transparent 34%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-.wrap{width:min(1080px,92%);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--cyan)}nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
-.hero{padding:65px 0 55px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}.tag{color:var(--green);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:14px 0}h1 span{color:var(--cyan)}p{color:var(--muted)}.hero p{max-width:620px;font-size:17px}.hero-card,.card{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 16px 40px #0003}.shield{font-size:82px;text-align:center}.hero-card h3{text-align:center;margin:0}.hero-card p{text-align:center;font-size:14px}
-.btn{display:inline-block;background:var(--cyan);color:#04111e;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:10px;margin-top:12px;border:0;cursor:pointer}
-section{padding:30px 0 48px}.section-title{font-size:28px;margin:0 0 8px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.card h3{margin:8px 0}.ico{font-size:28px}.card p{font-size:14px}
-.tool{margin-top:18px}.field{width:100%;padding:13px 14px;border:1px solid #35516e;border-radius:10px;background:#071525;color:var(--text);font-size:16px;margin:8px 0}.result{min-height:28px;color:var(--green);font-weight:700;margin-top:8px}.hint{font-size:12px;color:var(--muted)}
-.tips{padding-left:20px;color:var(--muted)}.tips li{margin:8px 0}.notice{border-left:3px solid var(--green);padding:12px 15px;background:#102a2a;border-radius:8px;color:#c8f8e8;font-size:14px}
-footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:35px}.grid{grid-template-columns:1fr}nav{display:none}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header class="top">
-  <div class="brand">MATIN <span>NADAF</span></div>
-  <nav><a href="#tools">Tools</a><a href="#safety">Safety Tips</a><a href="#about">About</a></nav>
-</header>
-<main>
-<section class="hero">
- <div>
-  <div class="tag">Cyber safety • Learn • Protect</div>
-  <h1>Stay Safe in the <span>Digital World.</span></h1>
-  <p>Welcome to Matin Nadaf Cyber Safety — simple tools and practical guidance to help you protect your accounts, phone and personal information online.</p>
-  <a class="btn" href="#tools">Explore Safety Tools</a>
- </div>
- <div class="hero-card"><div class="shield">🛡️</div><h3>Think Before You Click</h3><p>Pause. Check the source. Protect your information.</p></div>
-</section>
-
-<section id="tools">
- <div class="tag">Free learning tools</div><h2 class="section-title">Cyber Safety Tools</h2>
- <p>These checks run in your browser. Your entries are not sent to a server.</p>
- <div class="grid">
-  <div class="card tool">
-   <div class="ico">🔐</div><h3>Password Strength Check</h3>
-   <p>Check a password's basic strength. Don't enter a password you currently use.</p>
-   <input class="field" id="pw" type="password" placeholder="Try a sample password" autocomplete="off">
-   <button class="btn" onclick="checkPassword()">Check strength</button>
-   <div class="result" id="pwResult" aria-live="polite"></div>
-   <div class="hint">Tip: use a unique, long passphrase for every account.</div>
-  </div>
-  <div class="card tool">
-   <div class="ico">📱</div><h3>Phone Number Format</h3>
-   <p>Check whether a number looks like a 10-digit Indian mobile number. This does not identify its owner.</p>
-   <input class="field" id="phone" inputmode="numeric" maxlength="10" placeholder="Enter 10 digits">
-   <button class="btn" onclick="checkPhone()">Check format</button>
-   <div class="result" id="phoneResult" aria-live="polite"></div>
-  </div>
-  <div class="card">
-   <div class="ico">🚨</div><h3>Scam Awareness</h3>
-   <p>Learn how to spot suspicious calls, messages, links and payment requests.</p>
-   <a class="btn" href="#safety">Read safety tips</a>
-  </div>
- </div>
-</section>
-
-<section id="safety">
- <div class="tag">Protect your accounts</div><h2 class="section-title">5 Important Safety Tips</h2>
- <div class="card">
-  <ol class="tips">
-   <li>Never share an OTP, PIN, password or recovery code with anyone.</li>
-   <li>Don't open unexpected links or install apps sent by unknown people.</li>
-   <li>Turn on two-step verification wherever it is available.</li>
-   <li>Use a different, strong password for each important account.</li>
-   <li>If you suspect fraud in India, contact your bank immediately and report it at <a href="https://www.cybercrime.gov.in" target="_blank" rel="noopener" style="color:var(--cyan)">cybercrime.gov.in</a> or call 1930.</li>
-  </ol>
-  <div class="notice">Remember: a legitimate service will not ask you to reveal your OTP or password over a call or message.</div>
- </div>
-</section>
-
-<section id="about">
- <div class="tag">About this website</div><h2 class="section-title">Learn Cybersecurity the Right Way</h2>
- <p>This is an educational cyber-safety page. It does not hack phones, trace people, access private accounts or collect personal data. Practice only on systems and accounts you own or have clear permission to test.</p>
-</section>
-</main>
-<footer>© 2026 Matin Nadaf • Cyber Safety Awareness</footer>
-</div>
-<script>
-function checkPassword(){
- const p=document.getElementById('pw').value;
- const out=document.getElementById('pwResult');
- if(!p){out.textContent='Please enter a sample password.';return;}
- let score=0;
- if(p.length>=12)score++;
- if(/[a-z]/.test(p)&&/[A-Z]/.test(p))score++;
- if(/[0-9]/.test(p))score++;
- if(/[^A-Za-z0-9]/.test(p))score++;
- const labels=['Very weak','Needs improvement','Fair','Good','Strong'];
- out.textContent='Basic estimate: '+labels[score]+(p.length<12?' — try 12+ characters.':'');
-}
-function checkPhone(){
- const p=document.getElementById('phone').value.replace(/\D/g,'');
- const out=document.getElementById('phoneResult');
- if(!p){out.textContent='Please enter a number.';return;}
- out.textContent=/^[6-9][0-9]{9}$/.test(p)?'Format looks like an Indian mobile number. Ownership is not checked.':'This does not look like a standard 10-digit Indian mobile number.';
-}
-</script>
-</body>
-</html>
+<!doctype html><nhtml lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Matin Nadaf Cyber Safety: simple Hindi guides to passwords, phishing, OTP scams and phone safety."><title>Matin Nadaf Cyber Safety</title><style>
+:root{--bg:#07111f;--card:#102139;--text:#eff7ff;--muted:#afc1d5;--cyan:#4bdcff;--mint:#55e2b0;--line:#29435f}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0,#163b5d,transparent 35%),var(--bg);color:var(--text);font:16px/1.65 system-ui,Arial}.wrap{width:min(1080px,92%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}.logo{font-weight:900;letter-spacing:1px}.logo span,h1 span{color:var(--cyan)}nav{display:flex;gap:16px;flex-wrap:wrap}a{color:var(--cyan)}nav a{text-decoration:none;font-size:14px}.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center;padding:65px 0}.eyebrow{color:var(--mint);font-size:12px;letter-spacing:2px;font-weight:800}h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:12px 0}.lead,.muted{color:var(--muted)}.lead{font-size:18px}.panel,.card{background:linear-gradient(145deg,#122641,#0b192b);border:1px solid var(--line);border-radius:18px;padding:22px}.heroart{text-align:center}.heroart b{font-size:82px}.btn{display:inline-block;background:var(--cyan);color:#04111d;padding:11px 16px;border-radius:10px;font-weight:800;text-decoration:none;margin:8px 8px 0 0;border:0;cursor:pointer}.btn.alt{background:#1a3550;color:var(--text);border:1px solid #3a5878}section{padding:28px 0 42px}h2{font-size:30px;margin:5px 0}.sub{color:var(--muted);margin-top:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px}.card p{color:var(--muted);font-size:14px}.ico{font-size:30px}details{margin-top:12px}summary{cursor:pointer;font-weight:800}.field{width:100%;padding:12px;background:#071525;border:1px solid #385471;color:white;border-radius:9px;margin:8px 0}.out{color:var(--mint);font-weight:700;min-height:28px}.list{color:var(--muted);padding-left:22px}.list li{margin:8px 0}.notice{background:#102d2b;border-left:3px solid var(--mint);padding:13px;border-radius:8px;color:#d9fff0}footer{text-align:center;border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:13px}@media(max-width:740px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding:40px 0}.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap"><header><div class="logo">MATIN <span>NADAF</span></div><nav><a href="#learn">Guides</a><a href="#tools">Tools</a><a href="#tips">Safety tips</a><a href="#about">About</a></nav></header><main><section class="hero"><div><div class="eyebrow">CYBER SAFETY IN SIMPLE HINDI</div><h1>Learn. Protect.<br><span>Stay Safe Online.</span></h1><p class="lead">Apne phone, online accounts aur personal information ko scams se bachana seekhein. Beginner-friendly guides aur simple practice tools.</p><a class="btn" href="#learn">Free guides padhein</a><a class="btn alt" href="#tools">Safety tools</a></div><div class="panel heroart"><b>🛡️</b><h3>Socho • Jaancho • Phir Click Karo</h3><p class="muted">Apni privacy ko priority dein.</p></div></section>
+<section id="learn"><div class="eyebrow">LEARNING CENTER</div><h2>Cyber Safety Guides</h2><p class="sub">Aasan Hindi mein chhote lessons.</p><div class="grid">
+<article class="card"><div class="ico">🎣</div><h3>Phishing kya hai?</h3><p>Fake messages ya websites ke zariye password, OTP ya personal details lene ki koshish phishing hoti hai.</p><details><summary>Kaise bachein?</summary><p>Sender ko verify karein, unknown links na kholein, aur official app ya website khud type karke kholein.</p></details></article>
+<article class="card"><div class="ico">🔑</div><h3>Strong password</h3><p>Har account ke liye alag aur lamba password rakhein.</p><details><summary>Achhi aadat</summary><p>12–16 ya usse zyada characters ka unique passphrase use karein. Two-step verification on rakhein.</p></details></article>
+<article class="card"><div class="ico">📲</div><h3>OTP aur UPI safety</h3><p>OTP, UPI PIN, CVV aur recovery code kisi ko na batayein.</p><details><summary>Yaad rakhein</summary><p>Paise receive karne ke liye UPI PIN enter karne ki zaroorat nahi hoti. Unknown collect request approve na karein.</p></details></article>
+<article class="card"><div class="ico">📡</div><h3>Public Wi-Fi</h3><p>Public network par sensitive kaam karte waqt savdhaan rahein.</p><details><summary>Safe browsing</summary><p>HTTPS address check karein, file sharing band rakhein, aur unknown Wi-Fi networks se bachein.</p></details></article>
+<article class="card"><div class="ico">📱</div><h3>Phone security</h3><p>Screen lock, updates aur app permissions check karte rahein.</p><details><summary>Quick check</summary><p>Apps trusted app stores se install karein. Unnecessary permissions hata dein.</p></details></article>
+<article class="card"><div class="ico">🧾</div><h3>Cyber fraud report</h3><p>Financial cyber fraud ho to turant bank ko inform karein.</p><details><summary>India mein help</summary><p><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">National Cyber Crime Reporting Portal</a> par report karein; financial cyber fraud helpline 1930 hai.</p></details></article></div></section>
+<section id="tools"><div class="eyebrow">BROWSER PRACTICE</div><h2>Free Safety Tools</h2><p class="sub">Ye basic checks isi browser mein chalte hain; data kisi server par send nahi hota.</p><div class="grid"><div class="card"><div class="ico">🔐</div><h3>Sample password checker</h3><p>Sirf sample password test karein, asli password kabhi na likhein.</p><input class="field" id="pw" type="password" placeholder="Sample password"><button class="btn" onclick="pwcheck()">Check</button><div class="out" id="pwout"></div><small class="muted">Educational estimate only; full security audit nahi.</small></div><div class="card"><div class="ico">📞</div><h3>Indian number format</h3><p>Format check hota hai, owner ya location trace nahi hoti.</p><input class="field" id="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number"><button class="btn" onclick="phcheck()">Check format</button><div class="out" id="phout"></div></div><div class="card"><div class="ico">🚨</div><h3>Scam message checklist</h3><ul class="list"><li>Unknown sender?</li><li>Urgent payment ya prize ka pressure?</li><li>OTP/password maang raha hai?</li><li>Suspicious link ya attachment?</li></ul><p>Aisa ho to ruk kar independently verify karein.</p></div></div></section>
+<section id="tips"><div class="eyebrow">DO THIS TODAY</div><h2>5-Point Safety Checklist</h2><div class="panel"><ol class="list"><li>Important accounts par two-step verification enable karein.</li><li>Har account ka unique password rakhein.</li><li>Phone aur apps updated rakhein.</li><li>Unknown links, QR codes aur attachments se savdhaan rahein.</li><li>Account recovery details update rakhein.</li></ol><div class="notice">Kisi ko bhi OTP, password, UPI PIN ya recovery code na batayein — chahe woh bank/support staff hone ka dawa kare.</div></div></section>
+<section id="about"><div class="eyebrow">ABOUT</div><h2>Matin Nadaf Cyber Safety</h2><p class="muted">Yeh educational website online safety awareness ke liye hai. Yeh kisi ka phone hack, private account access, number trace ya personal data collect nahi karti. Sirf apne accounts aur permission wale systems par practice karein.</p><p class="muted">General awareness only. Kisi incident mein apne bank, service provider ya official authorities se sampark karein.</p></section></main><footer>© 2026 Matin Nadaf Cyber Safety • Learn responsibly and stay safe online.</footer></div><script>
+function pwcheck(){let p=document.getElementById('pw').value,o=document.getElementById('pwout');if(!p){o.textContent='Sample password enter karein.';return}let s=0;if(p.length>=12)s++;if(/[a-z]/.test(p)&&/[A-Z]/.test(p))s++;if(/[0-9]/.test(p))s++;if(/[^A-Za-z0-9]/.test(p))s++;o.textContent=['Bahut kamzor','Kamzor','Theek-thaak','Achha','Strong'][s]+' — basic estimate only.'}
+function phcheck(){let p=document.getElementById('phone').value.replace(/\D/g,''),o=document.getElementById('phout');if(!p){o.textContent='Number enter karein.';return}o.textContent=/^[6-9]\d{9}$/.test(p)?'Indian mobile number ka format sahi lagta hai.':'Standard 10-digit Indian mobile format nahi lagta.'}
+</script></body></html>
